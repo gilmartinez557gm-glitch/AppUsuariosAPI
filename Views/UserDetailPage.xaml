@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppUsuariosAPI.Views.UserDetailPage" Title="Detalle de usuario" BackgroundColor="#F4F7FB">
+    <ScrollView><VerticalStackLayout Padding="24" Spacing="14" HorizontalOptions="Center">
+        <Image x:Name="UserImage" HeightRequest="150" WidthRequest="150" Aspect="AspectFill" />
+        <Label x:Name="NameLabel" FontSize="26" FontAttributes="Bold" TextColor="#172B4D" HorizontalTextAlignment="Center" />
+        <Label x:Name="EmailLabel" TextColor="#62718A" HorizontalTextAlignment="Center" />
+        <Label x:Name="PhoneLabel" TextColor="#45546B" HorizontalTextAlignment="Center" />
+    </VerticalStackLayout></ScrollView>
+</ContentPage>

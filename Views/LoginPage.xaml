@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppUsuariosAPI.Views.LoginPage"
+             Title="Iniciar sesión" BackgroundColor="#F4F7FB">
+    <ScrollView><VerticalStackLayout Padding="28" Spacing="18" VerticalOptions="Center">
+        <Label Text="Usuarios" FontSize="34" FontAttributes="Bold" TextColor="#172B4D" HorizontalOptions="Center" />
+        <Label Text="Accede con tu cuenta DummyJSON" FontSize="16" TextColor="#62718A" HorizontalOptions="Center" />
+        <Entry x:Name="UsernameEntry" Placeholder="Usuario" Text="emilys" ClearButtonVisibility="WhileEditing" />
+        <Entry x:Name="PasswordEntry" Placeholder="Contraseña" Text="emilyspass" IsPassword="True" />
+        <Button x:Name="LoginButton" Text="Iniciar sesión" Clicked="OnLoginClicked" BackgroundColor="#3157D5" TextColor="White" CornerRadius="12" HeightRequest="52" />
+        <ActivityIndicator x:Name="BusyIndicator" IsRunning="False" IsVisible="False" Color="#3157D5" />
+        <Label Text="II Examen de Gil David Martinez" FontSize="13" TextColor="#78869B" HorizontalOptions="Center" />
+    </VerticalStackLayout></ScrollView>
+</ContentPage>

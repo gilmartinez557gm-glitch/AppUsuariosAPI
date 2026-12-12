@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppUsuariosAPI.Views.UsersPage" Title="Usuarios" BackgroundColor="#F4F7FB">
+    <Grid RowDefinitions="Auto,*" Padding="16">
+        <Label x:Name="StatusLabel" Grid.Row="0" Text="Cargando usuarios…" TextColor="#62718A" Margin="4,0,4,10" />
+        <CollectionView x:Name="UsersCollection" Grid.Row="1" SelectionMode="Single" SelectionChanged="OnSelectionChanged">
+            <CollectionView.ItemTemplate><DataTemplate>
+                <Border BackgroundColor="White" StrokeThickness="0" StrokeShape="RoundRectangle 14" Padding="12" Margin="0,0,0,10">
+                    <Grid ColumnDefinitions="68,*" ColumnSpacing="12">
+                        <Image Grid.Column="0" Source="{Binding image}" HeightRequest="64" WidthRequest="64" Aspect="AspectFill" />
+                        <VerticalStackLayout Grid.Column="1" Spacing="3" VerticalOptions="Center">
+                            <Label Text="{Binding FullName}" FontAttributes="Bold" FontSize="16" TextColor="#172B4D" />
+                            <Label Text="{Binding email}" FontSize="13" TextColor="#62718A" />
+                            <Label Text="{Binding phone}" FontSize="13" TextColor="#45546B" />
+                        </VerticalStackLayout>
+                    </Grid>
+                </Border>
+            </DataTemplate></CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppUsuariosAPI.Views.ProfilePage" Title="Mi perfil" BackgroundColor="#F4F7FB">
+    <ScrollView><VerticalStackLayout Padding="24" Spacing="16">
+        <Border StrokeThickness="0" BackgroundColor="White" StrokeShape="RoundRectangle 20" Padding="22">
+            <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Image x:Name="ProfileImage" Source="https://dummyjson.com/icon/emilys/128" HeightRequest="120" WidthRequest="120" Aspect="AspectFill" />
+                <Label x:Name="NameLabel" FontSize="24" FontAttributes="Bold" TextColor="#172B4D" HorizontalTextAlignment="Center" />
+                <Label x:Name="EmailLabel" FontSize="15" TextColor="#62718A" HorizontalTextAlignment="Center" />
+            </VerticalStackLayout>
+        </Border>
+        <Button Text="Tomar o elegir foto" Clicked="OnPhotoClicked" BackgroundColor="#E6ECFF" TextColor="#2949B8" CornerRadius="12" />
+        <Button Text="Obtener mi ubicación" Clicked="OnLocationClicked" BackgroundColor="#E6ECFF" TextColor="#2949B8" CornerRadius="12" />
+        <Label x:Name="LocationLabel" Text="Ubicación: aún no consultada" TextColor="#45546B" HorizontalTextAlignment="Center" />
+        <Button Text="Ver usuarios" Clicked="OnUsersClicked" BackgroundColor="#3157D5" TextColor="White" CornerRadius="12" />
+        <Button Text="Cerrar sesión" Clicked="OnLogoutClicked" BackgroundColor="#FFF0F0" TextColor="#A12D37" CornerRadius="12" />
+    </VerticalStackLayout></ScrollView>
+</ContentPage>
